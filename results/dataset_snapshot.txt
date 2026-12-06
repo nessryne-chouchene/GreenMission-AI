@@ -1,0 +1,6 @@
+Snapshot utilisé: 2026-11-18
+LLM du catalogue: 60
+Fichier source: master_environmental_dataset.xlsx
+Réparations de dates: 22998
+Réparations décimales: {'First AnswerToken (s)': 6992, 'MedianFirst Chunk (s)': 6833, 'MedianTokens/s': 568, 'P5Tokens/s': 1002, 'P95First Chunk (s)': 6864, 'PUE': 36832, 'WUE (Site)': 2279, 'WUE (Source)': 21263}
+Notes: ['DeepSeek V3 (DeepSeek): observations dupliquées contradictoires au 2026-11-18 -> modèle exclu']

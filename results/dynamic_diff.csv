@@ -1,0 +1,12 @@
+task,ancien,nouveau,changement
+Extraction factures,Llama 4 Maverick,Llama 4 Maverick,Terminée (décision conservée)
+Résumé réunion,Llama 4 Maverick,Llama 4 Maverick,Terminée (décision conservée)
+Traduction contrat EN→FR,Gemini 2.5 Flash (Vertex),Gemini 2.5 Flash (Vertex),Terminée (décision conservée)
+Extraction CV candidats,Llama 3.3 70B (Exécutée),Llama 3.3 70B (Exécutée),Inchangée
+Script ETL Python,o3-mini (Exécutée),o3-mini (Exécutée),Inchangée
+Analyse risques fournisseur,Gemini 2.5 Flash (Vertex) (Exécutée),Gemini 2.5 Flash (Vertex) (Exécutée),Inchangée
+Revue de code,o3-mini (Exécutée),o3-mini (Exécutée),Inchangée
+Rédaction newsletter,GPT-5 mini (minimal) (Exécutée),GPT-5 mini (minimal) (Exécutée),Inchangée
+Résumé rapport annuel,Gemini 2.5 Flash (Vertex) (Exécutée),— (Reportée),Exécutée → Reportée
+Traduction FAQ,Llama 4 Maverick (Exécutée),Llama 4 Maverick (Exécutée),Inchangée
+Analyse incident sécurité,—,o3 (Exécutée),Nouvelle tâche

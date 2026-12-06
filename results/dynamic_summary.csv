@@ -1,0 +1,3 @@
+stratégie,mode,statut,valide,violations,violations_qualité,violations_délai,violations_budget,tâches_exécutées,tâches_reportées,énergie_Wh,carbone_g,eau_mL,énergie_prudente_Wh,temps_s,qualité_moyenne,temps_calcul_s,consommé_énergie_Wh
+Plan initial,nominal,optimal,True,0,0,0,0,10,0,12.639332788601402,3.5647104939478553,39.02915936961306,12.639332788601402,139.80325477863587,48.7,0.11203309998381883,0.0
+Après réoptimisation,nominal,optimal,True,0,0,0,0,7,1,12.100949256194655,3.815611439117802,49.14161496393313,12.100949256194655,96.7478370459943,56.0,0.09462099999655038,1.7731131665578628
