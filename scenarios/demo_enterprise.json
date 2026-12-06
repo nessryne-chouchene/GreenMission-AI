@@ -1,0 +1,114 @@
+{
+  "name": "Entreprise — lot quotidien de tâches IA",
+  "description": "Tâches synthétiques (scénario de démonstration) ; caractéristiques des LLM issues du dataset officiel.",
+  "config": {
+    "energy_budget_wh": 16.0,
+    "carbon_budget_g": null,
+    "water_budget_ml": null,
+    "max_time_s": 200,
+    "mode": "nominal",
+    "k": 1.0,
+    "objective": "energy"
+  },
+  "tasks": [
+    {
+      "name": "Extraction factures",
+      "type": "Extraction",
+      "tokens": 300,
+      "min_quality": 40,
+      "deadline_s": 15,
+      "priority": 3,
+      "mandatory": true
+    },
+    {
+      "name": "Traduction contrat EN→FR",
+      "type": "Traduction",
+      "tokens": 1000,
+      "min_quality": 25,
+      "deadline_s": 40,
+      "priority": 3,
+      "mandatory": true
+    },
+    {
+      "name": "Résumé réunion",
+      "type": "Résumé",
+      "tokens": 300,
+      "min_quality": 40,
+      "deadline_s": 20,
+      "priority": 2,
+      "mandatory": true
+    },
+    {
+      "name": "Analyse risques fournisseur",
+      "type": "Analyse complexe",
+      "tokens": 1500,
+      "min_quality": 78,
+      "deadline_s": 85,
+      "priority": 3,
+      "mandatory": true
+    },
+    {
+      "name": "Rédaction newsletter",
+      "type": "Rédaction",
+      "tokens": 1000,
+      "min_quality": 20,
+      "deadline_s": 150,
+      "priority": 1,
+      "mandatory": false
+    },
+    {
+      "name": "Script ETL Python",
+      "type": "Programmation",
+      "tokens": 1500,
+      "min_quality": 70,
+      "deadline_s": 60,
+      "priority": 2,
+      "mandatory": true
+    },
+    {
+      "name": "Extraction CV candidats",
+      "type": "Extraction",
+      "tokens": 1000,
+      "min_quality": 45,
+      "deadline_s": 50,
+      "priority": 2,
+      "mandatory": true
+    },
+    {
+      "name": "Résumé rapport annuel",
+      "type": "Résumé",
+      "tokens": 1500,
+      "min_quality": 55,
+      "deadline_s": 180,
+      "priority": 1,
+      "mandatory": false
+    },
+    {
+      "name": "Revue de code",
+      "type": "Programmation",
+      "tokens": 1000,
+      "min_quality": 60,
+      "deadline_s": 100,
+      "priority": 2,
+      "mandatory": false
+    },
+    {
+      "name": "Traduction FAQ",
+      "type": "Traduction",
+      "tokens": 1500,
+      "min_quality": 18,
+      "deadline_s": 200,
+      "priority": 1,
+      "mandatory": false
+    }
+  ],
+  "new_priority_task": {
+    "name": "Analyse incident sécurité",
+    "type": "Analyse complexe",
+    "tokens": 1000,
+    "min_quality": 80,
+    "deadline_s": 110,
+    "priority": 3,
+    "mandatory": true
+  }
+}
